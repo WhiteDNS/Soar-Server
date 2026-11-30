@@ -2,6 +2,15 @@
 // Translation is applied to authored UI only. Account names, notes, URLs and input values are never translated.
 const panelI18n = (() => {
  const catalog = {
+ "توکن API ماشین": "Machine API token",
+ "برای پنل فروش یا سیستم مدیریت چند سرور، اینجا توکن بسازید. توکن فقط به حساب‌های کاربری دسترسی دارد، فقط یک بار نمایش داده می‌شود و مثل رمز مدیر است. ساخت توکن جدید، توکن قبلی را باطل می‌کند.": "Create a token here for a sales panel or a multi-server manager. It reaches user accounts only, is shown once, and works like an administrator password. Creating a new token revokes the previous one.",
+ "توکن API": "API token",
+ "ساخت توکن جدید": "Create new token",
+ "باطل کردن توکن": "Revoke token",
+ "توکن API فعال است.": "An API token is active.",
+ "توکن API ساخته نشده است.": "No API token has been created.",
+ "توکن قبلی، اگر وجود دارد، فوراً باطل می‌شود. توکن جدید فقط همین یک بار نمایش داده می‌شود.": "Any previous token is revoked at once. The new token is shown only this once.",
+ "پنل اصلی یا سیستم فروشی که از این توکن استفاده می‌کند دیگر به این سرور دسترسی ندارد.": "A main panel or sales system using this token loses access to this server.",
  "اصلی": "Main",
  "این پنل در داکر اجرا می‌شود و بازیابی از داخل پنل ممکن نیست. روش بازیابی در راهنمای داکر (docs/DOCKER.fa.md) آمده است.": "This panel runs in Docker, so restore is not available inside the panel. The Docker guide (docs/DOCKER.fa.md) describes how to restore.",
  "این پنل در داکر اجرا می‌شود. برای به‌روزرسانی، روی سرور در پوشهٔ فایل compose اجرا کنید: docker compose pull && docker compose up -d": "This panel runs in Docker. To update, run this on the server in the compose file's folder: docker compose pull && docker compose up -d",
