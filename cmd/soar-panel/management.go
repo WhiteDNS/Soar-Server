@@ -26,7 +26,7 @@ func managementCommand(args []string) (bool, error) {
 		return true, cmd.Run()
 	}
 	switch args[0] {
-	case "maintenance", "maintenance-status", "latest-release", "server-info", "configure-tunnels", "configure-network":
+	case "maintenance", "maintenance-status", "latest-release", "server-info", "configure-tunnels", "configure-network", "api-token":
 	default:
 		return false, nil
 	}
@@ -43,6 +43,7 @@ func managementCommand(args []string) (bool, error) {
 	ports := f.String("ports", "", "Comma separated allowed destination ports")
 	country := f.String("country", "", "IR or GLOBAL")
 	publicIP := f.String("public-ip", "", "Public IPv4 for DNS instructions")
+	revoke := f.Bool("revoke", false, "Remove the billing API token (api-token only)")
 	if err := f.Parse(args[1:]); err != nil {
 		return true, err
 	}
@@ -122,6 +123,16 @@ func managementCommand(args []string) (bool, error) {
 	defer s.Close()
 	if !s.Initialized() {
 		return true, errors.New("database not initialized")
+	}
+	if args[0] == "api-token" {
+		if *revoke {
+			return true, s.RevokeAPIToken()
+		}
+		t, err := s.RotateAPIToken()
+		if err == nil {
+			fmt.Println(t)
+		}
+		return true, err
 	}
 	if args[0] == "server-info" {
 		info, err := s.ServerManagementInfo()

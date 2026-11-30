@@ -183,7 +183,7 @@ func (h *HTTP) serveHTTP(w http.ResponseWriter, r *http.Request) {
 			return
 		}
 		switch r.URL.Path {
-		case "/egress.js", "/egress.css", "/", "/index.html", "/app.js", "/diagnostics.js", "/diagnostics.css", "/antiflood.js", "/maintenance.js", "/telegram.js", "/i18n.js", "/ltr.css", "/settings.js", "/ui.js", "/tokens.css", "/redesign.css", "/style.css", "/fonts/vazirmatn.ttf", "/fonts/vazirmatn.woff2":
+		case "/egress.js", "/egress.css", "/", "/index.html", "/app.js", "/diagnostics.js", "/diagnostics.css", "/antiflood.js", "/maintenance.js", "/telegram.js", "/api-token.js", "/i18n.js", "/ltr.css", "/settings.js", "/ui.js", "/tokens.css", "/redesign.css", "/style.css", "/fonts/vazirmatn.ttf", "/fonts/vazirmatn.woff2":
 			if r.URL.Path == "/" || r.URL.Path == "/index.html" {
 				raw, e := webFiles.ReadFile("web/index.html")
 				if e != nil {
@@ -212,6 +212,10 @@ func (h *HTTP) serveHTTP(w http.ResponseWriter, r *http.Request) {
 		default:
 			http.NotFound(w, r)
 		}
+		return
+	}
+	if r.Header.Get("Authorization") != "" {
+		h.machineAPI(w, r)
 		return
 	}
 	session, ok := h.authenticated(r)
@@ -308,6 +312,10 @@ func (h *HTTP) serveHTTP(w http.ResponseWriter, r *http.Request) {
 	}
 	if r.URL.Path == "/api/admin" {
 		h.adminCredentials(w, r)
+		return
+	}
+	if r.URL.Path == "/api/api-token" {
+		h.apiTokenAdmin(w, r)
 		return
 	}
 	if r.URL.Path == "/api/clients/delete" {

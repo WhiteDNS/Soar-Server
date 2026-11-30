@@ -244,7 +244,7 @@ $('export-csv').onclick=()=>{const fields=['Name','Zone','Status','Upload bytes'
 async function loadPage(page=currentPage,ticket=navigationId){
  if(page==='logs'){await Promise.all([window.panelDiagnostics?.load(),window.panelEgress?.loadReport()]);return;}
  if(page==='antiflood'){await window.panelAntiFlood?.load();return;}
- if(page==='admin'){await loadAdmin();return;}
+ if(page==='admin'){await Promise.all([loadAdmin(),window.panelApiToken?.load()]);return;}
  if(['backup','updates','security'].includes(page)){await window.panelMaintenance?.load(page);return;}
  if(page==='settings'){
   const [s]=await Promise.all([api('/settings'),window.panelTelegram?.load(),window.panelEgress?.loadSettings()]);if(!csrf||ticket!==navigationId||currentPage!==page)return;
