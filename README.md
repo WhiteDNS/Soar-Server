@@ -93,7 +93,7 @@ sudo apt-get install -y curl
 ## پروژهٔ اصلی و مجوزها
 
 - [سورس اصلی Lantern Soar](https://github.com/getlantern/soar) · [وب‌سایت رسمی](https://soar.lantern.io/).
-- موتور سمت سرور: [Soar v0.2.4](https://github.com/getlantern/soar/tree/v0.2.4)، تحت [Apache-2.0](https://github.com/getlantern/soar/blob/v0.2.4/LICENSE).
+- موتور سمت سرور: [Soar v0.2.6](https://github.com/getlantern/soar/tree/v0.2.6)، تحت [Apache-2.0](https://github.com/getlantern/soar/blob/v0.2.6/LICENSE).
 - [مجوز این مخزن](LICENSE) · [اعتبار وابستگی‌ها](NOTICE).
 
 ظاهر و گردش کار از [پنل سنایی / 3x-ui](https://github.com/MHSanaei/3x-ui) الهام گرفته‌اند؛ کد و دارایی‌های آن وارد این پروژه نشده‌اند. پنل توسط WhiteDNS مستقل از Lantern و 3x-ui نگهداری می‌شود.

@@ -4,8 +4,8 @@ github.com/WhiteDNS/CottenDNS v0.0.0-20261103161330-be99443db5c6 h1:arXY2CCdffCH
 github.com/WhiteDNS/CottenDNS v0.0.0-20261103161330-be99443db5c6/go.mod h1:pEWfPJF7EAz4JhrgUiH4LwWOjdgGIfcp15Vdo+2RzGk=
 github.com/WhiteDNS/CottenDNS v0.0.0-20261104173402-5e2a9045e0fb h1:Zo8tNKTMgHdF1lGlHqKPuGDS7xJsoQX9GBPayWe8uPE=
 github.com/WhiteDNS/CottenDNS v0.0.0-20261104173402-5e2a9045e0fb/go.mod h1:pEWfPJF7EAz4JhrgUiH4LwWOjdgGIfcp15Vdo+2RzGk=
-github.com/getlantern/soar v0.2.4 h1:SD1QN+wzjkIKOBZn+1ERXPqwIZAm0mrYgrH52BudIrQ=
-github.com/getlantern/soar v0.2.4/go.mod h1:6T2+Kbx0GVqYIHqfEaUqlYI5ZRRVZYYhuoMWcxHC+xA=
+github.com/getlantern/soar v0.2.6 h1:+6yHefUB72VcdbOpKRbP9l8qVV+Wn5tH4ceiG2PYHjU=
+github.com/getlantern/soar v0.2.6/go.mod h1:6T2+Kbx0GVqYIHqfEaUqlYI5ZRRVZYYhuoMWcxHC+xA=
 github.com/klauspost/compress v1.18.5 h1:/h1gH5Ce+VWNLSWqPzOVn6XBO+vJbCNGvjoaGBFW2IE=
 github.com/klauspost/compress v1.18.5/go.mod h1:cwPg85FWrGar70rWktvGQj8/hthj3wpl0PGDogxkrSQ=
 github.com/klauspost/cpuid/v2 v2.3.0 h1:S4CRMLnYUhGeDFDqkGriYKdfoFlDnMtqTiI/sFzhA9Y=
